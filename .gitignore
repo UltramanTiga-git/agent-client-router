@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+demo
+test_runner
+build/
+build-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
